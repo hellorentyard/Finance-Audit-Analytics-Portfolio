@@ -25,11 +25,11 @@ Welcome to my applied accounting, audit analytics, and financial modeling portfo
 
 ---
 
-### 3. 3-Statement Financial Model & Ratio Analysis (Listed FMCG Company)
+### 3. Statement Financial Model & Ratio Analysis (Listed FMCG Company)
 * **Tools:** Python (`openpyxl`), Excel / LibreOffice Calc (Ind AS / IFRS)
 * **Objective:** Built a dynamic 8-year financial model (5-year historical + 3-year forecast) integrating the Income Statement, Balance Sheet, and Cash Flow Statement.
 * **Key Findings:** Benchmarked liquidity, solvency, and profitability ratios and modeled FY27E EBITDA sensitivity across varying revenue growth and COGS margin assumptions.
-* **Project Resources:** [Download 3-Statement Financial Model](./FMCG_3Statement_Model.xlsx) | [Download Model Builder Notebook](./Project3_FMCG_3Statement_Model.ipynb)
+* **Project Resources:** [Download 3-Statement Financial Model](./FMCG_3Statement_Model.xlsx) | [Download Model Builder Notebook](./FMCG_3Statement_Model.ipynb)
 
 ---
 
