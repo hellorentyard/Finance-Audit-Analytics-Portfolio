@@ -2,6 +2,11 @@
 **B.Com (Management Accounting & International Finance) | Python • Advanced Excel • Power BI • Tableau • Tally Prime**  
 📍 Surat, Gujarat, India | 📧 shubhamsingh2world@gmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/shubhamsinghrajeshshs/)
 
+# Shubham Singh — Finance, Audit & Analytics Portfolio
+**B.Com (Management Accounting & International Finance) | Python • Advanced Excel • Power BI • Tableau • Tally Prime**  
+📍 Surat, Gujarat, India | 📧 shubhamsingh2world@gmail.com | 🔗 [LinkedIn](https://linkedin.com) | 💻 [GitHub Repository](https://github.com)
+
+---
 
 ### Portfolio Overview
 Welcome to my applied accounting, audit analytics, and financial modeling portfolio. Each project below includes both the **executive output deliverables** (Excel models, compliance trackers, Power BI dashboards) and the **underlying Python notebooks and datasets** used to build them.
